@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-10",
+  "removedIcons": [],
+  "icons": [
+    {
+      "name": "Google Analytics",
+      "packageName": "com.google.android.apps.giant",
+      "activityName": "com.google.android.apps.giant.activity.MainActivity",
+      "drawableName": "ic_analytics",
+      "category": "GOOGLE",
+      "popular": false,
+      "tags": ["analytics", "google", "stats", "traffic"],
+      "imageUrl": "icons/ic_analytics.png"
+    },
+    {
+      "name": "Authenticator",
+      "packageName": "com.google.android.apps.authenticator2",
+      "activityName": "com.google.android.apps.authenticator.AuthenticatorActivity",
+      "drawableName": "ic_authenticator",
+      "category": "GOOGLE",
+      "popular": true,
+      "tags": ["authenticator", "2fa", "otp", "security", "google"],
+      "imageUrl": "icons/ic_authenticator.png"
+    },
+    {
+      "name": "Bajaj Finance",
+      "packageName": "org.altruist.BajajExperia",
+      "activityName": "org.altruist.BajajExperia.MainActivity",
+      "drawableName": "ic_bajaj_finance",
+      "category": "FINANCE",
+      "popular": false,
+      "tags": ["bajaj", "finserv", "finance", "emi", "loan", "upi"],
+      "imageUrl": "icons/ic_bajaj_finance.png"
+    }
+  ],
+  "removedWallpapers": [],
+  "wallpapers": []
+}
