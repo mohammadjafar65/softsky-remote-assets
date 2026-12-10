@@ -51,6 +51,45 @@
       "popular": true,
       "tags": ["reddit", "forum", "community", "social"],
       "imageUrl": "icons/ic_reddit.png"
+    },    {
+      "name": "Axis Mobile",
+      "packageName": "com.axis.mobile",
+      "activityName": "com.axis.mobile.MainActivity",
+      "drawableName": "ic_axis_mobile",
+      "category": "FINANCE",
+      "popular": false,
+      "tags": ["axis", "bank", "mobile", "banking", "upi", "finance"],
+      "imageUrl": "icons/ic_axis_mobile.png"
+    },
+    {
+      "name": "Blackmagic Camera",
+      "packageName": "com.blackmagicdesign.android.blackmagiccam",
+      "activityName": "com.blackmagicdesign.android.blackmagiccam.ui.MainActivity",
+      "drawableName": "ic_blackmagic_camera",
+      "category": "PRODUCTIVITY",
+      "popular": false,
+      "tags": ["blackmagic", "camera", "video", "cinema", "pro"],
+      "imageUrl": "icons/ic_blackmagic_camera.png"
+    },
+    {
+      "name": "Al Quran",
+      "packageName": "com.greentech.quran",
+      "activityName": "com.greentech.quran.ui.apponboarding.OnboardingActivity",
+      "drawableName": "ic_al_quran",
+      "category": "PRODUCTIVITY",
+      "popular": false,
+      "tags": ["quran", "al quran", "islam", "reading"],
+      "imageUrl": "icons/ic_al_quran.png"
+    },
+    {
+      "name": "Clash of Clans",
+      "packageName": "com.supercell.clashofclans",
+      "activityName": "com.supercell.titan.GameApp",
+      "drawableName": "ic_clash_of_clans",
+      "category": "ENTERTAINMENT",
+      "popular": true,
+      "tags": ["clash of clans", "coc", "supercell", "game"],
+      "imageUrl": "icons/ic_clash_of_clans.png"
     }
   ],
   "removedWallpapers": [],
