@@ -32,6 +32,25 @@
       "popular": false,
       "tags": ["bajaj", "finserv", "finance", "emi", "loan", "upi"],
       "imageUrl": "icons/ic_bajaj_finance.png"
+    },
+    {
+      "name": "CheQ",
+      "packageName": "com.cheq.retail",
+      "activityName": "com.cheq.retail.MainActivity",
+      "drawableName": "ic_cheq",
+      "category": "FINANCE",
+      "popular": false,
+      "tags": ["cheq", "credit card", "bill", "payments", "finance"],
+      "imageUrl": "icons/ic_cheq.png"
+    },{
+      "name": "Reddit",
+      "packageName": "com.reddit.frontpage",
+      "activityName": "com.reddit.frontpage.MainActivity",
+      "drawableName": "ic_reddit",
+      "category": "SOCIAL",
+      "popular": true,
+      "tags": ["reddit", "forum", "community", "social"],
+      "imageUrl": "icons/ic_reddit.png"
     }
   ],
   "removedWallpapers": [],
